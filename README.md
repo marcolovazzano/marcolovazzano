@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *Kindness is the language which the deaf can hear and the blind can see.* - **Mark Twain** 
+> *Action is eloquence.* - **William Shakespeare** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
