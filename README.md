@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *The only person who never makes mistakes is the person who never does anything.* - **Denis Waitley** 
+> *Life is a learning experience, only if you learn.* - **Yogi Berra** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
