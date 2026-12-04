@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *Life is a learning experience, only if you learn.* - **Yogi Berra** 
+> *I have not failed. I've just found 10,000 ways that won't work.* - **Thomas Edison** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
