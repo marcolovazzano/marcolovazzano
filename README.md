@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *I have not failed. I've just found 10,000 ways that won't work.* - **Thomas Edison** 
+> *The moment one gives close attention to anything, it becomes a mysterious, awesome, indescribably magnificent world in itself.* - **Henry Miller** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
