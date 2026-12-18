@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *Just because something doesn't do what you planned it to do doesn't mean it's useless.* - **Thomas Edison** 
+> *Don't judge each day by the harvest you reap but by the seeds that you plant.* - **Robert Louis Stevenson** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
