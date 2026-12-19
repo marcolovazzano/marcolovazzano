@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *Don't judge each day by the harvest you reap but by the seeds that you plant.* - **Robert Louis Stevenson** 
+> *Radiate boundless love towards the entire world — above, below, and across — unhindered, without ill will, without enmity.* - **The Buddha** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
