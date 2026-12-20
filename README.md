@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *Radiate boundless love towards the entire world — above, below, and across — unhindered, without ill will, without enmity.* - **The Buddha** 
+> *I love wisdom. And you can never be great at anything unless you love it. Not be in love with it, but love the thing, admire the thing. And it seems that if you love the thing, and you don't just want to possess it, it will find you.* - **Maya Angelou** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
