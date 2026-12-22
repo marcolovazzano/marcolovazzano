@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *An ant on the move does more than a dozing ox* - **Laozi** 
+> *In complete darkness we are all the same, it is only our knowledge and wisdom that separates us, don't let your eyes deceive you.* - **Janet Jackson** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
