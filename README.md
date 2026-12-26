@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *Do not turn back when you are just at the goal.* - **Publilius Syrus** 
+> *They say that time changes things, but you actually have to change them yourself.* - **Andy Warhol** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
