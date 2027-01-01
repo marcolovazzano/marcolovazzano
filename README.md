@@ -5,6 +5,6 @@
 
 **Quote of the day**
 
-> *To profit from good advice requires more wisdom than to give it.* - **Wilson Mizner** 
+> *Irony is the gaiety of reflection and the joy of wisdom.* - **Anatole France** 
 
 [![README.md](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml/badge.svg?branch=main)](https://github.com/marcolovazzano/marcolovazzano/actions/workflows/readme.yml)
